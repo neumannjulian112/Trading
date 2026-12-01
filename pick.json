@@ -3,10 +3,10 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-01T03:49:13.013789+00:00",
-  "generated_at_local": "01.12.2026, 04:49 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-01T04:35:07.814499+00:00",
+  "generated_at_local": "01.12.2026, 05:35 Uhr",
   "session_date": "2026-11-30",
   "ticker": "GOOGL",
   "name": "Alphabet",
@@ -16,7 +16,7 @@
   "volume": 70342500,
   "avg_volume": 35216097,
   "rel_volume": 2.0,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (283.72); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
     "sentiment": "positiv",
     "direction": "auf",
@@ -33,15 +33,35 @@
     "window_min": 15,
     "range_window": "15:30–15:45 Uhr",
     "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 283.72,
+    "range_low": 278.4,
+    "current_price": 294.78,
+    "vwap": 289.89,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": false,
     "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 294.78,
+    "stop": 278.4,
+    "risk_per_share": 16.38,
+    "target_1": 319.35,
+    "target_2": 327.54,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 61,
+    "capital": 17982.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "GOOGL",
@@ -49,7 +69,7 @@
       "change_pct": 7.35,
       "rel_volume": 2.0,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MSTR",
@@ -57,7 +77,7 @@
       "change_pct": -2.54,
       "rel_volume": 2.55,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "TSLA",
@@ -65,7 +85,7 @@
       "change_pct": 3.43,
       "rel_volume": 1.28,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "COIN",
@@ -73,7 +93,7 @@
       "change_pct": -2.92,
       "rel_volume": 1.18,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "INTC",
@@ -81,7 +101,7 @@
       "change_pct": 3.14,
       "rel_volume": 0.98,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MARA",
@@ -89,7 +109,7 @@
       "change_pct": 3.22,
       "rel_volume": 0.96,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
