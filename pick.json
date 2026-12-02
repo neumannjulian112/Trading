@@ -1,115 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-02T04:56:13.673170+00:00",
-  "generated_at_local": "02.12.2026, 05:56 Uhr",
-  "session_date": "2026-11-30",
-  "ticker": "IFX.DE",
-  "name": "Infineon",
-  "last_price": 44.42,
-  "previous_close": 43.49,
-  "change_pct": 2.14,
-  "volume": 5514619,
-  "avg_volume": 4791216,
-  "rel_volume": 1.15,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (44.81); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-02T11:46:28.644627+00:00",
+  "generated_at_local": "02.12.2026, 12:46 Uhr",
+  "session_date": "2026-12-01",
+  "ticker": "NIO",
+  "name": "NIO",
+  "last_price": 2.68,
+  "previous_close": 2.89,
+  "change_pct": -7.27,
+  "volume": 96606900,
+  "avg_volume": 39217724,
+  "rel_volume": 2.46,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
     "sentiment": "negativ",
     "direction": "ab",
-    "materiality": "gering",
-    "catalyst": false,
-    "summary": "AI-Bedenken und europäische Marktsorgen belasten, aber ohne Infineon-spezifische Nachricht.",
-    "headline": "European shares log modest November loss on AI concerns; Spanish elections in focus",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-tech-boost-082125436.html"
+    "materiality": "hoch",
+    "catalyst": true,
+    "summary": "Q3-Ergebnisse zeigen anhaltende Verluste und schwächere Q4-Guidance; Preiskampf belastet Kurs deutlich.",
+    "headline": "Why Nio Stock Tumbled on Tuesday",
+    "url": "https://www.fool.com/investing/2026/12/01/why-nio-stock-tumbled-on-tuesday/"
   },
-  "or_window_min": 15,
+  "or_window_min": 5,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
-    "window_min": 15,
-    "range_window": "09:00–09:15 Uhr",
-    "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 44.81,
-    "range_low": 44.5,
-    "current_price": 45.32,
-    "vwap": 44.79,
-    "breakout_status": "ausbruch_auf"
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
+    "window_min": 5,
+    "range_window": "15:30–15:35 Uhr",
+    "entry_decision": "ab 15:35 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
+    "vwap": null,
+    "volume": null,
     "trend": false
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 45.32,
-    "stop": 44.5,
-    "risk_per_share": 0.82,
-    "target_1": 46.55,
-    "target_2": 46.96,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 1219,
-    "capital": 55245.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "SAP.DE",
-      "name": "SAP",
-      "change_pct": -1.68,
-      "rel_volume": 3.72,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "P911.DE",
-      "name": "Porsche AG",
-      "change_pct": -1.88,
-      "rel_volume": 2.08,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "DHL.DE",
-      "name": "DHL Group",
-      "change_pct": 1.39,
-      "rel_volume": 2.5,
+      "ticker": "NIO",
+      "name": "NIO",
+      "change_pct": -7.27,
+      "rel_volume": 2.46,
       "catalyst": true,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "ADS.DE",
-      "name": "Adidas",
-      "change_pct": -1.98,
-      "rel_volume": 1.61,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "change_pct": 7.34,
+      "rel_volume": 1.25,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     },
     {
-      "ticker": "RHM.DE",
-      "name": "Rheinmetall",
-      "change_pct": -2.11,
-      "rel_volume": 1.42,
-      "catalyst": false,
-      "status": "ausbruch_ab"
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "change_pct": 7.22,
+      "rel_volume": 1.12,
+      "catalyst": true,
+      "status": null
     },
     {
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "change_pct": 0.73,
-      "rel_volume": 4.07,
+      "ticker": "AMD",
+      "name": "AMD",
+      "change_pct": 8.4,
+      "rel_volume": 0.89,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
+    },
+    {
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "change_pct": 6.93,
+      "rel_volume": 1.02,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro",
+      "change_pct": 7.78,
+      "rel_volume": 0.73,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
