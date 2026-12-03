@@ -3,45 +3,65 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-03T15:50:38.292867+00:00",
-  "generated_at_local": "03.12.2026, 16:50 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-03T16:24:20.900064+00:00",
+  "generated_at_local": "03.12.2026, 17:24 Uhr",
   "session_date": "2026-12-03",
-  "ticker": "MSTR",
-  "name": "MicroStrategy",
-  "last_price": 73.09,
-  "previous_close": 83.97,
-  "change_pct": -12.96,
-  "volume": 43028523,
-  "avg_volume": 20511209,
-  "rel_volume": 2.1,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "INTC",
+  "name": "Intel",
+  "last_price": 62.52,
+  "previous_close": 60.5,
+  "change_pct": 3.33,
+  "volume": 28938983,
+  "avg_volume": 127767747,
+  "rel_volume": 0.23,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (62.39); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
     "sentiment": "negativ",
     "direction": "ab",
-    "materiality": "hoch",
-    "catalyst": true,
-    "summary": "Bitcoin-Crash durch Quantenverschlüsselungs-Warnung führt zu 14-15% Kurseinbruch bei MicroStrategy.",
-    "headline": "Strategy, Coinbase, and Robinhood stocks slide as bitcoin drops",
-    "url": "https://finance.yahoo.com/markets/crypto/article/strategy-coinbase-and-robinhood-stocks-slide-as-bitcoin-drops-151219280.html"
+    "materiality": "mittel",
+    "catalyst": false,
+    "summary": "Intel bleibt unter Druck durch wachsenden Kompetenzvorsprung von Nvidia, kein frischer Catalyst.",
+    "headline": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html"
   },
-  "or_window_min": 5,
+  "or_window_min": 15,
   "orb": {
     "market": "NYSE / Nasdaq",
     "open_local": "15:30 Uhr",
-    "window_min": 5,
-    "range_window": "15:30–15:35 Uhr",
-    "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "window_min": 15,
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 62.39,
+    "range_low": 60.95,
+    "current_price": 63.04,
+    "vwap": 62.66,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": true,
+    "volume": true,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 3,
+  "trade_plan": {
+    "entry": 63.04,
+    "stop": 60.95,
+    "risk_per_share": 2.09,
+    "target_1": 66.17,
+    "target_2": 67.22,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 478,
+    "capital": 30133.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "MSTR",
@@ -49,7 +69,7 @@
       "change_pct": -12.96,
       "rel_volume": 2.1,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "COIN",
@@ -57,7 +77,7 @@
       "change_pct": -8.42,
       "rel_volume": 1.29,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MARA",
@@ -65,7 +85,7 @@
       "change_pct": -7.67,
       "rel_volume": 0.48,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "AMD",
@@ -73,7 +93,7 @@
       "change_pct": 4.73,
       "rel_volume": 0.25,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "F",
@@ -81,7 +101,7 @@
       "change_pct": -3.01,
       "rel_volume": 0.31,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "NVDA",
@@ -89,7 +109,7 @@
       "change_pct": -2.0,
       "rel_volume": 0.39,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
