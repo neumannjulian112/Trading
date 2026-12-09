@@ -3,10 +3,10 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-09T00:03:54.351589+00:00",
-  "generated_at_local": "09.12.2026, 01:03 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-09T00:36:30.560678+00:00",
+  "generated_at_local": "09.12.2026, 01:36 Uhr",
   "session_date": "2026-12-08",
   "ticker": "SOFI",
   "name": "SoFi",
@@ -16,7 +16,7 @@
   "volume": 81438711,
   "avg_volume": 53002109,
   "rel_volume": 1.54,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (12.89); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
     "sentiment": "neutral",
     "direction": "unklar",
@@ -33,15 +33,35 @@
     "window_min": 15,
     "range_window": "15:30–15:45 Uhr",
     "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 12.89,
+    "range_low": 12.73,
+    "current_price": 13.06,
+    "vwap": 12.88,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": true,
     "trend": false
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 13.06,
+    "stop": 12.73,
+    "risk_per_share": 0.33,
+    "target_1": 13.55,
+    "target_2": 13.72,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 3030,
+    "capital": 39572.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "SOFI",
@@ -49,7 +69,7 @@
       "change_pct": 3.07,
       "rel_volume": 1.54,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MSFT",
@@ -57,7 +77,7 @@
       "change_pct": 3.99,
       "rel_volume": 1.01,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "SMCI",
@@ -65,7 +85,7 @@
       "change_pct": -3.21,
       "rel_volume": 1.17,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "PLTR",
@@ -73,7 +93,7 @@
       "change_pct": 3.86,
       "rel_volume": 0.7,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "F",
@@ -81,7 +101,7 @@
       "change_pct": -2.64,
       "rel_volume": 0.97,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "NIO",
@@ -89,7 +109,7 @@
       "change_pct": -2.11,
       "rel_volume": 1.16,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
