@@ -1,115 +1,95 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-09T00:36:30.560678+00:00",
-  "generated_at_local": "09.12.2026, 01:36 Uhr",
-  "session_date": "2026-12-08",
-  "ticker": "SOFI",
-  "name": "SoFi",
-  "last_price": 13.08,
-  "previous_close": 12.69,
-  "change_pct": 3.07,
-  "volume": 81438711,
-  "avg_volume": 53002109,
-  "rel_volume": 1.54,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (12.89); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-09T21:24:00.855247+00:00",
+  "generated_at_local": "09.12.2026, 22:24 Uhr",
+  "session_date": "2026-12-09",
+  "ticker": "AIR.PA",
+  "name": "Airbus",
+  "last_price": 201.7,
+  "previous_close": 196.78,
+  "change_pct": 2.5,
+  "volume": 770016,
+  "avg_volume": 1119056,
+  "rel_volume": 0.69,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "neutral",
-    "direction": "unklar",
-    "materiality": "gering",
-    "catalyst": false,
-    "summary": "Schlagzeilen behandeln Kryptowährungen und allgemeine Markttrends, nicht spezifisch SoFi-Geschäft.",
-    "headline": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit?",
-    "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/when-would-you-have-had-to-buy-dogecoin-or-shiba-inu-to-still-be-in-profit/"
+    "sentiment": "positiv",
+    "direction": "auf",
+    "materiality": "mittel",
+    "catalyst": true,
+    "summary": "Airbus sichert sich UK-Förderung für Flüssigwasserstoff-Flugzeugtechnologie, was Innovationskraft und Zukunftspotenzial unterstreicht.",
+    "headline": "Airbus (ENXTPA:AIR) Secures UK Funding For Liquid Hydrogen Aircraft Technology",
+    "url": "https://finance.yahoo.com/energy/articles/airbus-enxtpa-air-secures-uk-181635971.html"
   },
   "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 15,
-    "range_window": "15:30–15:45 Uhr",
-    "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 12.89,
-    "range_low": 12.73,
-    "current_price": 13.06,
-    "vwap": 12.88,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
-    "trend": false
+    "vwap": null,
+    "volume": null,
+    "trend": true
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 13.06,
-    "stop": 12.73,
-    "risk_per_share": 0.33,
-    "target_1": 13.55,
-    "target_2": 13.72,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 3030,
-    "capital": 39572.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "SOFI",
-      "name": "SoFi",
-      "change_pct": 3.07,
-      "rel_volume": 1.54,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "change_pct": 3.99,
-      "rel_volume": 1.01,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "SMCI",
-      "name": "Super Micro",
-      "change_pct": -3.21,
-      "rel_volume": 1.17,
+      "ticker": "ASML.AS",
+      "name": "ASML",
+      "change_pct": -1.88,
+      "rel_volume": 1.06,
       "catalyst": true,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "change_pct": 3.86,
-      "rel_volume": 0.7,
+      "ticker": "RHM.DE",
+      "name": "Rheinmetall",
+      "change_pct": 2.41,
+      "rel_volume": 0.79,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "F",
-      "name": "Ford",
-      "change_pct": -2.64,
-      "rel_volume": 0.97,
+      "ticker": "BAYN.DE",
+      "name": "Bayer",
+      "change_pct": 1.1,
+      "rel_volume": 1.6,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "NIO",
-      "name": "NIO",
-      "change_pct": -2.11,
-      "rel_volume": 1.16,
+      "ticker": "AIR.PA",
+      "name": "Airbus",
+      "change_pct": 2.5,
+      "rel_volume": 0.69,
       "catalyst": true,
-      "status": "in_spanne"
+      "status": null
+    },
+    {
+      "ticker": "VOW3.DE",
+      "name": "Volkswagen",
+      "change_pct": 1.57,
+      "rel_volume": 1.07,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "DBK.DE",
+      "name": "Deutsche Bank",
+      "change_pct": 1.55,
+      "rel_volume": 0.79,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
