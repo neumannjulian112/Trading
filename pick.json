@@ -1,115 +1,95 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-10T04:58:33.935030+00:00",
-  "generated_at_local": "10.12.2026, 05:58 Uhr",
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-10T23:09:10.761836+00:00",
+  "generated_at_local": "11.12.2026, 00:09 Uhr",
   "session_date": "2026-12-09",
-  "ticker": "MSTR",
-  "name": "MicroStrategy",
-  "last_price": 70.1,
-  "previous_close": 64.4,
-  "change_pct": 8.85,
-  "volume": 46138600,
-  "avg_volume": 24575929,
-  "rel_volume": 1.88,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (69.31); 1/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "ticker": "AIR.PA",
+  "name": "Airbus",
+  "last_price": 201.7,
+  "previous_close": 196.78,
+  "change_pct": 2.5,
+  "volume": 770016,
+  "avg_volume": 1122866,
+  "rel_volume": 0.69,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
     "sentiment": "positiv",
     "direction": "auf",
     "materiality": "mittel",
-    "catalyst": false,
-    "summary": "Bitcoin über $50k und positive Sentiment-Verschiebung führen zu Kursgewinnen bei Bitcoin-Proxy-Aktie.",
-    "headline": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-    "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html"
+    "catalyst": true,
+    "summary": "Airbus sichert sich UK-Förderung für Flüssigwasserstoff-Flugzeugtechnologie, strategische Zukunftsinvestition.",
+    "headline": "Why Airbus News Could Push Some Investors Toward ETFs",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-airbus-news-could-push-121208582.html"
   },
   "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 15,
-    "range_window": "15:30–15:45 Uhr",
-    "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 69.31,
-    "range_low": 67.62,
-    "current_price": 70.09,
-    "vwap": 69.36,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": false,
-    "trend": false
+    "vwap": null,
+    "volume": null,
+    "trend": true
   },
-  "quality": 1,
-  "trade_plan": {
-    "entry": 70.09,
-    "stop": 67.62,
-    "risk_per_share": 2.47,
-    "target_1": 73.8,
-    "target_2": 75.03,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 404,
-    "capital": 28316.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "MARA",
-      "name": "MARA Holdings",
-      "change_pct": 16.46,
-      "rel_volume": 1.56,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "change_pct": 8.85,
-      "rel_volume": 1.88,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "change_pct": 8.84,
-      "rel_volume": 1.59,
-      "catalyst": true,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "SMCI",
-      "name": "Super Micro",
-      "change_pct": 6.85,
-      "rel_volume": 0.81,
-      "catalyst": true,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "change_pct": -4.3,
+      "ticker": "ASML.AS",
+      "name": "ASML",
+      "change_pct": -1.88,
       "rel_volume": 1.05,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "change_pct": -3.98,
-      "rel_volume": 1.02,
+      "ticker": "RHM.DE",
+      "name": "Rheinmetall",
+      "change_pct": 2.41,
+      "rel_volume": 0.78,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
+    },
+    {
+      "ticker": "BAYN.DE",
+      "name": "Bayer",
+      "change_pct": 1.1,
+      "rel_volume": 1.59,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "AIR.PA",
+      "name": "Airbus",
+      "change_pct": 2.5,
+      "rel_volume": 0.69,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "VOW3.DE",
+      "name": "Volkswagen",
+      "change_pct": 1.57,
+      "rel_volume": 1.08,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "DBK.DE",
+      "name": "Deutsche Bank",
+      "change_pct": 1.55,
+      "rel_volume": 0.78,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
