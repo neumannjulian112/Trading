@@ -3,45 +3,65 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-12T06:31:18.605312+00:00",
-  "generated_at_local": "12.12.2026, 07:31 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-12T06:59:49.312729+00:00",
+  "generated_at_local": "12.12.2026, 07:59 Uhr",
   "session_date": "2026-12-11",
-  "ticker": "GME",
-  "name": "GameStop",
-  "last_price": 20.8,
-  "previous_close": 25.23,
-  "change_pct": -17.56,
-  "volume": 35762100,
-  "avg_volume": 7672237,
-  "rel_volume": 4.66,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "NFLX",
+  "name": "Netflix",
+  "last_price": 61.89,
+  "previous_close": 59.99,
+  "change_pct": 3.17,
+  "volume": 60746100,
+  "avg_volume": 41078276,
+  "rel_volume": 1.48,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (60.23); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
-    "sentiment": "negativ",
-    "direction": "ab",
-    "materiality": "hoch",
+    "sentiment": "positiv",
+    "direction": "auf",
+    "materiality": "mittel",
     "catalyst": true,
-    "summary": "600-Millionen-Aktien-Kapitalerhöhung führt zu Verwässerung und Verkaufsdruck.",
-    "headline": "GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.",
-    "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html"
+    "summary": "Gewinn von US-Rechten zur Fußball-Weltmeisterschaft 2030/2034 ist wesentlicher strategischer Katalysator.",
+    "headline": "Netflix Reportedly Wins U.S. Rights To Men's 2030, 2034 World Cup",
+    "url": "https://www.mediapost.com/publications/article/420063/netflix-wins-us-rights-to-mens-2030-2034-world.html"
   },
-  "or_window_min": 5,
+  "or_window_min": 15,
   "orb": {
     "market": "NYSE / Nasdaq",
     "open_local": "15:30 Uhr",
-    "window_min": 5,
-    "range_window": "15:30–15:35 Uhr",
-    "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "window_min": 15,
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 60.23,
+    "range_low": 58.88,
+    "current_price": 61.88,
+    "vwap": 61.11,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": true,
+    "volume": false,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 61.88,
+    "stop": 58.88,
+    "risk_per_share": 3.0,
+    "target_1": 66.38,
+    "target_2": 67.88,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 333,
+    "capital": 20606.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "GME",
@@ -49,7 +69,7 @@
       "change_pct": -17.56,
       "rel_volume": 4.66,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "NIO",
@@ -57,7 +77,7 @@
       "change_pct": 6.05,
       "rel_volume": 1.69,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "MARA",
@@ -65,7 +85,7 @@
       "change_pct": -8.66,
       "rel_volume": 1.06,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "MSTR",
@@ -73,7 +93,7 @@
       "change_pct": -6.48,
       "rel_volume": 1.16,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "META",
@@ -81,7 +101,7 @@
       "change_pct": 5.85,
       "rel_volume": 1.13,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "NFLX",
@@ -89,7 +109,7 @@
       "change_pct": 3.17,
       "rel_volume": 1.48,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
