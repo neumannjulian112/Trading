@@ -1,115 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-15T04:00:26.537440+00:00",
-  "generated_at_local": "15.12.2026, 05:00 Uhr",
-  "session_date": "2026-12-11",
-  "ticker": "SAP.DE",
-  "name": "SAP",
-  "last_price": 183.12,
-  "previous_close": 186.6,
-  "change_pct": -1.86,
-  "volume": 2093678,
-  "avg_volume": 2246583,
-  "rel_volume": 0.93,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (183.78); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-15T10:47:20.562759+00:00",
+  "generated_at_local": "15.12.2026, 11:47 Uhr",
+  "session_date": "2026-12-14",
+  "ticker": "BA",
+  "name": "Boeing",
+  "last_price": 151.17,
+  "previous_close": 159.87,
+  "change_pct": -5.44,
+  "volume": 18210400,
+  "avg_volume": 8571565,
+  "rel_volume": 2.12,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "neutral",
-    "direction": "unklar",
-    "materiality": "gering",
-    "catalyst": false,
-    "summary": "Nachricht zu Oracles KI-Umsatz, nicht zu SAP selbst.",
-    "headline": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
+    "sentiment": "positiv",
+    "direction": "auf",
+    "materiality": "hoch",
+    "catalyst": true,
+    "summary": "Boeing sichert sich $19,5 Mrd. Flugzeugauftrag; zusätzlich profitiert von India-US Handelsabkommen und globalen Rüstungsausgaben.",
+    "headline": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light",
+    "url": "https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html"
   },
-  "or_window_min": 15,
+  "or_window_min": 5,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
-    "window_min": 15,
-    "range_window": "09:00–09:15 Uhr",
-    "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 183.78,
-    "range_low": 182.82,
-    "current_price": 184.24,
-    "vwap": 183.96,
-    "breakout_status": "ausbruch_auf"
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
+    "window_min": 5,
+    "range_window": "15:30–15:35 Uhr",
+    "entry_decision": "ab 15:35 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
+    "vwap": null,
+    "volume": null,
     "trend": false
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 184.24,
-    "stop": 182.82,
-    "risk_per_share": 1.42,
-    "target_1": 186.37,
-    "target_2": 187.08,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 704,
-    "capital": 129705.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "BAS.DE",
-      "name": "BASF",
-      "change_pct": -2.64,
-      "rel_volume": 1.38,
-      "catalyst": false,
-      "status": "ausbruch_auf"
+      "ticker": "BA",
+      "name": "Boeing",
+      "change_pct": -5.44,
+      "rel_volume": 2.12,
+      "catalyst": true,
+      "status": null
     },
     {
-      "ticker": "DHL.DE",
-      "name": "DHL Group",
-      "change_pct": -2.65,
+      "ticker": "NIO",
+      "name": "NIO",
+      "change_pct": 4.94,
+      "rel_volume": 2.0,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "change_pct": -5.6,
+      "rel_volume": 1.04,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "GME",
+      "name": "GameStop",
+      "change_pct": -3.03,
+      "rel_volume": 1.63,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "change_pct": 3.84,
       "rel_volume": 1.17,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "change_pct": -2.27,
-      "rel_volume": 1.28,
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "change_pct": -4.01,
+      "rel_volume": 1.11,
       "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "DBK.DE",
-      "name": "Deutsche Bank",
-      "change_pct": -2.46,
-      "rel_volume": 1.03,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "ASML.AS",
-      "name": "ASML",
-      "change_pct": 2.51,
-      "rel_volume": 0.98,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "BMW.DE",
-      "name": "BMW",
-      "change_pct": 2.83,
-      "rel_volume": 0.83,
-      "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
