@@ -1,115 +1,87 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-12T06:59:49.312729+00:00",
-  "generated_at_local": "12.12.2026, 07:59 Uhr",
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-15T02:13:56.387125+00:00",
+  "generated_at_local": "15.12.2026, 03:13 Uhr",
   "session_date": "2026-12-11",
-  "ticker": "NFLX",
-  "name": "Netflix",
-  "last_price": 61.89,
-  "previous_close": 59.99,
-  "change_pct": 3.17,
-  "volume": 60746100,
-  "avg_volume": 41078276,
-  "rel_volume": 1.48,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (60.23); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
-  "news": {
-    "sentiment": "positiv",
-    "direction": "auf",
-    "materiality": "mittel",
-    "catalyst": true,
-    "summary": "Gewinn von US-Rechten zur Fußball-Weltmeisterschaft 2030/2034 ist wesentlicher strategischer Katalysator.",
-    "headline": "Netflix Reportedly Wins U.S. Rights To Men's 2030, 2034 World Cup",
-    "url": "https://www.mediapost.com/publications/article/420063/netflix-wins-us-rights-to-mens-2030-2034-world.html"
-  },
+  "ticker": "BAS.DE",
+  "name": "BASF",
+  "last_price": 49.28,
+  "previous_close": 50.61,
+  "change_pct": -2.64,
+  "volume": 2551484,
+  "avg_volume": 1853144,
+  "rel_volume": 1.38,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "news": null,
   "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 15,
-    "range_window": "15:30–15:45 Uhr",
-    "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 60.23,
-    "range_low": 58.88,
-    "current_price": 61.88,
-    "vwap": 61.11,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": false,
-    "trend": true
+    "vwap": null,
+    "volume": null,
+    "trend": false
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 61.88,
-    "stop": 58.88,
-    "risk_per_share": 3.0,
-    "target_1": 66.38,
-    "target_2": 67.88,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 333,
-    "capital": 20606.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "GME",
-      "name": "GameStop",
-      "change_pct": -17.56,
-      "rel_volume": 4.66,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "NIO",
-      "name": "NIO",
-      "change_pct": 6.05,
-      "rel_volume": 1.69,
+      "ticker": "BAS.DE",
+      "name": "BASF",
+      "change_pct": -2.64,
+      "rel_volume": 1.38,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     },
     {
-      "ticker": "MARA",
-      "name": "MARA Holdings",
-      "change_pct": -8.66,
-      "rel_volume": 1.06,
+      "ticker": "DHL.DE",
+      "name": "DHL Group",
+      "change_pct": -2.65,
+      "rel_volume": 1.17,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "change_pct": -6.48,
-      "rel_volume": 1.16,
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "change_pct": -2.27,
+      "rel_volume": 1.28,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "META",
-      "name": "Meta",
-      "change_pct": 5.85,
-      "rel_volume": 1.13,
+      "ticker": "DBK.DE",
+      "name": "Deutsche Bank",
+      "change_pct": -2.46,
+      "rel_volume": 1.03,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "change_pct": 3.17,
-      "rel_volume": 1.48,
-      "catalyst": true,
-      "status": "ausbruch_auf"
+      "ticker": "ASML.AS",
+      "name": "ASML",
+      "change_pct": 2.51,
+      "rel_volume": 0.98,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "BMW.DE",
+      "name": "BMW",
+      "change_pct": 2.83,
+      "rel_volume": 0.83,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
