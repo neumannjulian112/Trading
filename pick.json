@@ -3,21 +3,29 @@
   "region_label": "Europa",
   "flag": "EU",
   "currency": "EUR",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-15T02:13:56.387125+00:00",
-  "generated_at_local": "15.12.2026, 03:13 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-15T04:00:26.537440+00:00",
+  "generated_at_local": "15.12.2026, 05:00 Uhr",
   "session_date": "2026-12-11",
-  "ticker": "BAS.DE",
-  "name": "BASF",
-  "last_price": 49.28,
-  "previous_close": 50.61,
-  "change_pct": -2.64,
-  "volume": 2551484,
-  "avg_volume": 1853144,
-  "rel_volume": 1.38,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
-  "news": null,
+  "ticker": "SAP.DE",
+  "name": "SAP",
+  "last_price": 183.12,
+  "previous_close": 186.6,
+  "change_pct": -1.86,
+  "volume": 2093678,
+  "avg_volume": 2246583,
+  "rel_volume": 0.93,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (183.78); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "news": {
+    "sentiment": "neutral",
+    "direction": "unklar",
+    "materiality": "gering",
+    "catalyst": false,
+    "summary": "Nachricht zu Oracles KI-Umsatz, nicht zu SAP selbst.",
+    "headline": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
+  },
   "or_window_min": 15,
   "orb": {
     "market": "Xetra",
@@ -25,15 +33,35 @@
     "window_min": 15,
     "range_window": "09:00–09:15 Uhr",
     "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 183.78,
+    "range_low": 182.82,
+    "current_price": 184.24,
+    "vwap": 183.96,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": true,
     "trend": false
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 184.24,
+    "stop": 182.82,
+    "risk_per_share": 1.42,
+    "target_1": 186.37,
+    "target_2": 187.08,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 704,
+    "capital": 129705.0,
+    "currency": "EUR"
+  },
   "watchlist_top": [
     {
       "ticker": "BAS.DE",
@@ -41,7 +69,7 @@
       "change_pct": -2.64,
       "rel_volume": 1.38,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "DHL.DE",
@@ -49,7 +77,7 @@
       "change_pct": -2.65,
       "rel_volume": 1.17,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "ALV.DE",
@@ -57,7 +85,7 @@
       "change_pct": -2.27,
       "rel_volume": 1.28,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "DBK.DE",
@@ -65,7 +93,7 @@
       "change_pct": -2.46,
       "rel_volume": 1.03,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "ASML.AS",
@@ -73,7 +101,7 @@
       "change_pct": 2.51,
       "rel_volume": 0.98,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "BMW.DE",
@@ -81,7 +109,7 @@
       "change_pct": 2.83,
       "rel_volume": 0.83,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
