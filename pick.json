@@ -1,115 +1,95 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "kein_setup",
-  "generated_at": "2026-12-16T06:56:07.693079+00:00",
-  "generated_at_local": "16.12.2026, 07:56 Uhr",
-  "session_date": "2026-12-14",
-  "ticker": "GME",
-  "name": "GameStop",
-  "last_price": 20.17,
-  "previous_close": 20.8,
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-16T17:25:28.427281+00:00",
+  "generated_at_local": "16.12.2026, 18:25 Uhr",
+  "session_date": "2026-12-16",
+  "ticker": "VOW3.DE",
+  "name": "Volkswagen",
+  "last_price": 64.62,
+  "previous_close": 66.64,
   "change_pct": -3.03,
-  "volume": 13010000,
-  "avg_volume": 7876680,
-  "rel_volume": 1.65,
-  "rationale": "Noch kein Long-Ausbruch in der Beobachtungsliste. Naechster Kandidat am Spannen-Hoch: GameStop (Spanne 20.1–20.65, aktuell 20.64).",
+  "volume": 1271470,
+  "avg_volume": 965178,
+  "rel_volume": 1.32,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "negativ",
-    "direction": "ab",
+    "sentiment": "positiv",
+    "direction": "auf",
     "materiality": "hoch",
     "catalyst": true,
-    "summary": "Geplante Emission von bis zu 600 Millionen Aktien löst 21%-Verkauf in einer Woche aus.",
-    "headline": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/15/gamestop-vs-shopify-which-retail-stock-is-a-better-buy-for-2027/"
+    "summary": "Vorstand genehmigt 4-Milliarden-Dollar-Investment für neues Audi-Werk in Georgia, strategische US-Expansion.",
+    "headline": "VW board backs US Audi plant touted by Trump",
+    "url": "https://finance.yahoo.com/economy/policy/articles/vw-board-backs-us-audi-161643046.html"
   },
   "or_window_min": 5,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 5,
-    "range_window": "15:30–15:35 Uhr",
-    "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 20.65,
-    "range_low": 20.1,
-    "current_price": 20.64,
-    "vwap": 20.87,
-    "breakout_status": "in_spanne"
+    "range_window": "09:00–09:05 Uhr",
+    "entry_decision": "ab 09:05 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": false,
-    "volume": false,
+    "vwap": null,
+    "volume": null,
     "trend": false
   },
-  "quality": 0,
-  "trade_plan": {
-    "entry": 20.65,
-    "stop": 20.1,
-    "risk_per_share": 0.55,
-    "target_1": 21.47,
-    "target_2": 21.75,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 1818,
-    "capital": 37542.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "GME",
-      "name": "GameStop",
+      "ticker": "RHM.DE",
+      "name": "Rheinmetall",
+      "change_pct": -5.21,
+      "rel_volume": 0.98,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "MC.PA",
+      "name": "LVMH",
+      "change_pct": -3.43,
+      "rel_volume": 1.45,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "VOW3.DE",
+      "name": "Volkswagen",
       "change_pct": -3.03,
-      "rel_volume": 1.65,
+      "rel_volume": 1.32,
       "catalyst": true,
-      "status": "in_spanne"
+      "status": null
     },
     {
-      "ticker": "NIO",
-      "name": "NIO",
-      "change_pct": 4.94,
-      "rel_volume": 1.99,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "MARA",
-      "name": "MARA Holdings",
-      "change_pct": -5.6,
-      "rel_volume": 1.04,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "SOFI",
-      "name": "SoFi",
-      "change_pct": -2.28,
-      "rel_volume": 1.08,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "change_pct": -4.01,
-      "rel_volume": 1.11,
+      "ticker": "BMW.DE",
+      "name": "BMW",
+      "change_pct": -2.4,
+      "rel_volume": 1.41,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "INTC",
-      "name": "Intel",
-      "change_pct": -5.11,
-      "rel_volume": 0.69,
+      "ticker": "SIE.DE",
+      "name": "Siemens",
+      "change_pct": -2.56,
+      "rel_volume": 1.27,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "AIR.PA",
+      "name": "Airbus",
+      "change_pct": -2.19,
+      "rel_volume": 1.39,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
