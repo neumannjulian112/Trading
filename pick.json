@@ -1,115 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-16T18:20:35.871873+00:00",
-  "generated_at_local": "16.12.2026, 19:20 Uhr",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-16T21:42:05.982470+00:00",
+  "generated_at_local": "16.12.2026, 22:42 Uhr",
   "session_date": "2026-12-16",
-  "ticker": "ASML.AS",
-  "name": "ASML",
-  "last_price": 1226.0,
-  "previous_close": 1197.4,
-  "change_pct": 2.39,
-  "volume": 836839,
-  "avg_volume": 762501,
-  "rel_volume": 1.1,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (1225.0); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "ticker": "MSTR",
+  "name": "MicroStrategy",
+  "last_price": 53.63,
+  "previous_close": 56.76,
+  "change_pct": -5.51,
+  "volume": 44033301,
+  "avg_volume": 26115153,
+  "rel_volume": 1.69,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
     "sentiment": "negativ",
     "direction": "ab",
     "materiality": "hoch",
     "catalyst": true,
-    "summary": "Niederlande plant Lobbying gegen US-Chip-Gesetz; ASML könnte 20% der 2026er Verkäufe aus China verlieren.",
-    "headline": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html"
+    "summary": "Überemission von STRC-Aktien führt zu Kursrückgang und Glaubwürdigkeitsverlust bei Investoren.",
+    "headline": "Strategy Slides 5% a Day After Hitting a 52-Week Low as Its Investor Relations Chief Admits, ‘We Did Over-Issue STRC’",
+    "url": "https://247wallst.com/investing/2026/12/16/strategy-slides-5-a-day-after-hitting-a-52-week-low-as-its-investor-relations-chief-admits-we-did-over-issue-strc/"
   },
   "or_window_min": 5,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
     "window_min": 5,
-    "range_window": "09:00–09:05 Uhr",
-    "entry_decision": "ab 09:05 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 1225.0,
-    "range_low": 1217.2,
-    "current_price": 1225.2,
-    "vwap": 1239.68,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "15:30–15:35 Uhr",
+    "entry_decision": "ab 15:35 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": false,
-    "volume": true,
-    "trend": true
+    "vwap": null,
+    "volume": null,
+    "trend": false
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 1225.2,
-    "stop": 1217.2,
-    "risk_per_share": 8.0,
-    "target_1": 1237.2,
-    "target_2": 1241.2,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 125,
-    "capital": 153150.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "RHM.DE",
-      "name": "Rheinmetall",
-      "change_pct": -5.21,
-      "rel_volume": 0.98,
-      "catalyst": false,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "MC.PA",
-      "name": "LVMH",
-      "change_pct": -3.43,
-      "rel_volume": 1.45,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "change_pct": -5.51,
+      "rel_volume": 1.69,
       "catalyst": true,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "VOW3.DE",
-      "name": "Volkswagen",
-      "change_pct": -3.03,
-      "rel_volume": 1.32,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "BMW.DE",
-      "name": "BMW",
-      "change_pct": -2.4,
-      "rel_volume": 1.41,
+      "ticker": "AMD",
+      "name": "AMD",
+      "change_pct": 9.3,
+      "rel_volume": 0.85,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "change_pct": -2.56,
-      "rel_volume": 1.27,
+      "ticker": "SMCI",
+      "name": "Super Micro",
+      "change_pct": 9.25,
+      "rel_volume": 0.78,
       "catalyst": true,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "AIR.PA",
-      "name": "Airbus",
-      "change_pct": -2.19,
-      "rel_volume": 1.39,
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": -4.13,
+      "rel_volume": 1.09,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "change_pct": 3.41,
+      "rel_volume": 1.11,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "change_pct": 4.54,
+      "rel_volume": 0.82,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
