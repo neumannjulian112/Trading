@@ -3,45 +3,65 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-16T21:42:05.982470+00:00",
-  "generated_at_local": "16.12.2026, 22:42 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-16T22:07:45.616041+00:00",
+  "generated_at_local": "16.12.2026, 23:07 Uhr",
   "session_date": "2026-12-16",
-  "ticker": "MSTR",
-  "name": "MicroStrategy",
-  "last_price": 53.63,
-  "previous_close": 56.76,
-  "change_pct": -5.51,
-  "volume": 44033301,
-  "avg_volume": 26115153,
-  "rel_volume": 1.69,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "AMD",
+  "name": "AMD",
+  "last_price": 454.45,
+  "previous_close": 415.79,
+  "change_pct": 9.3,
+  "volume": 29727769,
+  "avg_volume": 34770017,
+  "rel_volume": 0.85,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (445.78); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
-    "sentiment": "negativ",
-    "direction": "ab",
-    "materiality": "hoch",
-    "catalyst": true,
-    "summary": "Überemission von STRC-Aktien führt zu Kursrückgang und Glaubwürdigkeitsverlust bei Investoren.",
-    "headline": "Strategy Slides 5% a Day After Hitting a 52-Week Low as Its Investor Relations Chief Admits, ‘We Did Over-Issue STRC’",
-    "url": "https://247wallst.com/investing/2026/12/16/strategy-slides-5-a-day-after-hitting-a-52-week-low-as-its-investor-relations-chief-admits-we-did-over-issue-strc/"
+    "sentiment": "positiv",
+    "direction": "auf",
+    "materiality": "mittel",
+    "catalyst": false,
+    "summary": "AMD wird als Übernahme-Kandidat und alternative AI-Chip-Option erwähnt, profitiert von positiver Chip-Sector-Dynamik.",
+    "headline": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
+    "url": "https://www.tikr.com/blog/micron-and-sk-hynix-stocks-are-absurdly-cheap-now-time-to-buy?ref=yahoofinance&tlnk=yf-261216-qp9f9fmx"
   },
-  "or_window_min": 5,
+  "or_window_min": 15,
   "orb": {
     "market": "NYSE / Nasdaq",
     "open_local": "15:30 Uhr",
-    "window_min": 5,
-    "range_window": "15:30–15:35 Uhr",
-    "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "window_min": 15,
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 445.78,
+    "range_low": 435.42,
+    "current_price": 453.9,
+    "vwap": 444.88,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": true,
+    "volume": false,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 453.9,
+    "stop": 435.42,
+    "risk_per_share": 18.48,
+    "target_1": 481.62,
+    "target_2": 490.86,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 54,
+    "capital": 24511.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "MSTR",
@@ -49,7 +69,7 @@
       "change_pct": -5.51,
       "rel_volume": 1.69,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "AMD",
@@ -57,7 +77,7 @@
       "change_pct": 9.3,
       "rel_volume": 0.85,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "SMCI",
@@ -65,7 +85,7 @@
       "change_pct": 9.25,
       "rel_volume": 0.78,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "COIN",
@@ -73,7 +93,7 @@
       "change_pct": -4.13,
       "rel_volume": 1.09,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "NVDA",
@@ -81,7 +101,7 @@
       "change_pct": 3.41,
       "rel_volume": 1.11,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "INTC",
@@ -89,7 +109,7 @@
       "change_pct": 4.54,
       "rel_volume": 0.82,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
