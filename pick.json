@@ -3,26 +3,26 @@
   "region_label": "Europa",
   "flag": "EU",
   "currency": "EUR",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-16T02:29:18.267488+00:00",
-  "generated_at_local": "16.12.2026, 03:29 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-16T03:08:46.066094+00:00",
+  "generated_at_local": "16.12.2026, 04:08 Uhr",
   "session_date": "2026-12-14",
-  "ticker": "P911.DE",
-  "name": "Porsche AG",
-  "last_price": 46.85,
-  "previous_close": 44.9,
-  "change_pct": 4.34,
-  "volume": 1040256,
-  "avg_volume": 482116,
-  "rel_volume": 2.16,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "BMW.DE",
+  "name": "BMW",
+  "last_price": 58.94,
+  "previous_close": 57.4,
+  "change_pct": 2.68,
+  "volume": 2352214,
+  "avg_volume": 1417002,
+  "rel_volume": 1.66,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (58.94); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
     "sentiment": "neutral",
     "direction": "unklar",
     "materiality": "gering",
     "catalyst": false,
-    "summary": "AI-Risiko-Diskussion ohne direkten Bezug zu Porsche's Geschäft.",
+    "summary": "Allgemeine Luxusmarkttrends ohne BMW-spezifische Nachricht oder AI-Bezug.",
     "headline": "Who really measures AI risk? Lessons and takeaways from a recent Amodei interview",
     "url": "https://finance.yahoo.com/video/who-really-measures-ai-risk-lessons-and-takeaways-from-a-recent-amodei-interview-184143405.html"
   },
@@ -33,15 +33,35 @@
     "window_min": 15,
     "range_window": "09:00–09:15 Uhr",
     "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 58.94,
+    "range_low": 58.44,
+    "current_price": 59.8,
+    "vwap": 59.59,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": true,
     "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 3,
+  "trade_plan": {
+    "entry": 59.8,
+    "stop": 58.44,
+    "risk_per_share": 1.36,
+    "target_1": 61.84,
+    "target_2": 62.52,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 735,
+    "capital": 43953.0,
+    "currency": "EUR"
+  },
   "watchlist_top": [
     {
       "ticker": "P911.DE",
@@ -49,7 +69,7 @@
       "change_pct": 4.34,
       "rel_volume": 2.16,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "BAYN.DE",
@@ -57,7 +77,7 @@
       "change_pct": 4.84,
       "rel_volume": 1.8,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "BMW.DE",
@@ -65,7 +85,7 @@
       "change_pct": 2.68,
       "rel_volume": 1.66,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "VOW3.DE",
@@ -73,7 +93,7 @@
       "change_pct": 3.14,
       "rel_volume": 1.15,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "MBG.DE",
@@ -81,7 +101,7 @@
       "change_pct": 1.81,
       "rel_volume": 1.13,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "MC.PA",
@@ -89,7 +109,7 @@
       "change_pct": -1.92,
       "rel_volume": 1.04,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
