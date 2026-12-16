@@ -3,28 +3,28 @@
   "region_label": "Europa",
   "flag": "EU",
   "currency": "EUR",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-16T17:25:28.427281+00:00",
-  "generated_at_local": "16.12.2026, 18:25 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-16T18:20:35.871873+00:00",
+  "generated_at_local": "16.12.2026, 19:20 Uhr",
   "session_date": "2026-12-16",
-  "ticker": "VOW3.DE",
-  "name": "Volkswagen",
-  "last_price": 64.62,
-  "previous_close": 66.64,
-  "change_pct": -3.03,
-  "volume": 1271470,
-  "avg_volume": 965178,
-  "rel_volume": 1.32,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "ASML.AS",
+  "name": "ASML",
+  "last_price": 1226.0,
+  "previous_close": 1197.4,
+  "change_pct": 2.39,
+  "volume": 836839,
+  "avg_volume": 762501,
+  "rel_volume": 1.1,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (1225.0); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
-    "sentiment": "positiv",
-    "direction": "auf",
+    "sentiment": "negativ",
+    "direction": "ab",
     "materiality": "hoch",
     "catalyst": true,
-    "summary": "Vorstand genehmigt 4-Milliarden-Dollar-Investment für neues Audi-Werk in Georgia, strategische US-Expansion.",
-    "headline": "VW board backs US Audi plant touted by Trump",
-    "url": "https://finance.yahoo.com/economy/policy/articles/vw-board-backs-us-audi-161643046.html"
+    "summary": "Niederlande plant Lobbying gegen US-Chip-Gesetz; ASML könnte 20% der 2026er Verkäufe aus China verlieren.",
+    "headline": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html"
   },
   "or_window_min": 5,
   "orb": {
@@ -33,15 +33,35 @@
     "window_min": 5,
     "range_window": "09:00–09:05 Uhr",
     "entry_decision": "ab 09:05 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 1225.0,
+    "range_low": 1217.2,
+    "current_price": 1225.2,
+    "vwap": 1239.68,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": false,
+    "volume": true,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 1225.2,
+    "stop": 1217.2,
+    "risk_per_share": 8.0,
+    "target_1": 1237.2,
+    "target_2": 1241.2,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 125,
+    "capital": 153150.0,
+    "currency": "EUR"
+  },
   "watchlist_top": [
     {
       "ticker": "RHM.DE",
@@ -49,7 +69,7 @@
       "change_pct": -5.21,
       "rel_volume": 0.98,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "MC.PA",
@@ -57,7 +77,7 @@
       "change_pct": -3.43,
       "rel_volume": 1.45,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "VOW3.DE",
@@ -65,7 +85,7 @@
       "change_pct": -3.03,
       "rel_volume": 1.32,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "BMW.DE",
@@ -73,7 +93,7 @@
       "change_pct": -2.4,
       "rel_volume": 1.41,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "SIE.DE",
@@ -81,7 +101,7 @@
       "change_pct": -2.56,
       "rel_volume": 1.27,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "AIR.PA",
@@ -89,7 +109,7 @@
       "change_pct": -2.19,
       "rel_volume": 1.39,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
