@@ -3,45 +3,65 @@
   "region_label": "Europa",
   "flag": "EU",
   "currency": "EUR",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-17T13:30:24.873380+00:00",
-  "generated_at_local": "17.12.2026, 14:30 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-17T14:35:33.481666+00:00",
+  "generated_at_local": "17.12.2026, 15:35 Uhr",
   "session_date": "2026-12-17",
-  "ticker": "SIE.DE",
-  "name": "Siemens",
-  "last_price": 254.85,
-  "previous_close": 245.55,
-  "change_pct": 3.79,
-  "volume": 464438,
-  "avg_volume": 1054772,
-  "rel_volume": 0.44,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "ASML.AS",
+  "name": "ASML",
+  "last_price": 1289.2,
+  "previous_close": 1226.0,
+  "change_pct": 5.15,
+  "volume": 238235,
+  "avg_volume": 767004,
+  "rel_volume": 0.31,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (1273.0); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
     "sentiment": "positiv",
     "direction": "auf",
-    "materiality": "hoch",
-    "catalyst": true,
-    "summary": "Spin-off von Healthineers für vollständige Unabhängigkeit ist wesentliche Strukturmassnahme mit Kurspotenzial.",
-    "headline": "Siemens (XTRA:SIE) Agrees Healthineers Spin Off For Full Independence",
-    "url": "https://finance.yahoo.com/healthcare/articles/siemens-xtra-sie-agrees-healthineers-151443410.html"
+    "materiality": "mittel",
+    "catalyst": false,
+    "summary": "Mehrere Analysten sehen Erholungspotenzial nach 30% Rückgang, aber keine neuen Katalysatoren.",
+    "headline": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
+    "url": "https://stocktwits.com/news-articles/markets/equity/semiconductor-stocks-could-keep-bouncing-but-2028-visibility-limited-says-wells-fargo-nvda-intc-sndk-targets-cut/cNdcLlDRa2a"
   },
-  "or_window_min": 5,
+  "or_window_min": 15,
   "orb": {
     "market": "Xetra",
     "open_local": "09:00 Uhr",
-    "window_min": 5,
-    "range_window": "09:00–09:05 Uhr",
-    "entry_decision": "ab 09:05 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "window_min": 15,
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 1273.0,
+    "range_low": 1263.4,
+    "current_price": 1289.8,
+    "vwap": 1283.61,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": true,
+    "volume": false,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 1289.8,
+    "stop": 1263.4,
+    "risk_per_share": 26.4,
+    "target_1": 1329.4,
+    "target_2": 1342.6,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 37,
+    "capital": 47723.0,
+    "currency": "EUR"
+  },
   "watchlist_top": [
     {
       "ticker": "ENR.DE",
@@ -49,7 +69,7 @@
       "change_pct": 5.8,
       "rel_volume": 0.34,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "SIE.DE",
@@ -57,7 +77,7 @@
       "change_pct": 3.79,
       "rel_volume": 0.44,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "ASML.AS",
@@ -65,7 +85,7 @@
       "change_pct": 5.15,
       "rel_volume": 0.31,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "IFX.DE",
@@ -73,7 +93,7 @@
       "change_pct": 5.95,
       "rel_volume": 0.24,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "BAYN.DE",
@@ -81,7 +101,7 @@
       "change_pct": -2.14,
       "rel_volume": 0.3,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "DBK.DE",
@@ -89,7 +109,7 @@
       "change_pct": 2.17,
       "rel_volume": 0.21,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
