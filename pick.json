@@ -3,26 +3,26 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-17T18:24:42.895473+00:00",
-  "generated_at_local": "17.12.2026, 19:24 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-17T18:54:13.495356+00:00",
+  "generated_at_local": "17.12.2026, 19:54 Uhr",
   "session_date": "2026-12-17",
-  "ticker": "NVDA",
-  "name": "NVIDIA",
-  "last_price": 137.69,
-  "previous_close": 123.28,
-  "change_pct": 11.69,
-  "volume": 228027589,
-  "avg_volume": 273442521,
-  "rel_volume": 0.83,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "SMCI",
+  "name": "Super Micro",
+  "last_price": 24.81,
+  "previous_close": 23.04,
+  "change_pct": 7.66,
+  "volume": 20245268,
+  "avg_volume": 41636780,
+  "rel_volume": 0.49,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (24.24); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
-    "sentiment": "negativ",
-    "direction": "ab",
+    "sentiment": "positiv",
+    "direction": "auf",
     "materiality": "hoch",
     "catalyst": true,
-    "summary": "Mehrere Ermittlungen gegen CEO Jensen Huang und potenzielle Exportbeschränkungen stellen regulatorische Risiken dar.",
+    "summary": "Starke Performance mit 7% Anstieg, positive Nachfrage-Signale und Anthropic-Deal treiben Kurs nach oben.",
     "headline": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
     "url": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html"
   },
@@ -33,15 +33,35 @@
     "window_min": 5,
     "range_window": "15:30–15:35 Uhr",
     "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 24.24,
+    "range_low": 23.84,
+    "current_price": 24.89,
+    "vwap": 24.52,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": true,
+    "volume": false,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 2,
+  "trade_plan": {
+    "entry": 24.89,
+    "stop": 23.84,
+    "risk_per_share": 1.05,
+    "target_1": 26.46,
+    "target_2": 26.99,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 952,
+    "capital": 23695.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "NVDA",
@@ -49,7 +69,7 @@
       "change_pct": 11.69,
       "rel_volume": 0.83,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MSTR",
@@ -57,7 +77,7 @@
       "change_pct": 10.26,
       "rel_volume": 0.81,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "AMD",
@@ -65,7 +85,7 @@
       "change_pct": 10.21,
       "rel_volume": 0.47,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "SMCI",
@@ -73,7 +93,7 @@
       "change_pct": 7.66,
       "rel_volume": 0.49,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MARA",
@@ -81,7 +101,7 @@
       "change_pct": 7.24,
       "rel_volume": 0.5,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "COIN",
@@ -89,7 +109,7 @@
       "change_pct": 6.54,
       "rel_volume": 0.53,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
