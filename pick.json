@@ -1,115 +1,95 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-17T18:54:13.495356+00:00",
-  "generated_at_local": "17.12.2026, 19:54 Uhr",
-  "session_date": "2026-12-17",
-  "ticker": "SMCI",
-  "name": "Super Micro",
-  "last_price": 24.81,
-  "previous_close": 23.04,
-  "change_pct": 7.66,
-  "volume": 20245268,
-  "avg_volume": 41636780,
-  "rel_volume": 0.49,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (24.24); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-18T13:03:02.915934+00:00",
+  "generated_at_local": "18.12.2026, 14:03 Uhr",
+  "session_date": "2026-12-18",
+  "ticker": "DHL.DE",
+  "name": "DHL Group",
+  "last_price": 57.12,
+  "previous_close": 56.1,
+  "change_pct": 1.82,
+  "volume": 1076000,
+  "avg_volume": 1545919,
+  "rel_volume": 0.7,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "positiv",
-    "direction": "auf",
-    "materiality": "hoch",
-    "catalyst": true,
-    "summary": "Starke Performance mit 7% Anstieg, positive Nachfrage-Signale und Anthropic-Deal treiben Kurs nach oben.",
-    "headline": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
-    "url": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html"
+    "sentiment": "neutral",
+    "direction": "unklar",
+    "materiality": "gering",
+    "catalyst": false,
+    "summary": "Generische Branchenübersicht ohne spezifische DHL-Nachrichten.",
+    "headline": "Auto & Transport Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?siteid=yhoof2&yptr=yahoo"
   },
-  "or_window_min": 5,
+  "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
-    "window_min": 5,
-    "range_window": "15:30–15:35 Uhr",
-    "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 24.24,
-    "range_low": 23.84,
-    "current_price": 24.89,
-    "vwap": 24.52,
-    "breakout_status": "ausbruch_auf"
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
+    "window_min": 15,
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": false,
-    "trend": true
+    "vwap": null,
+    "volume": null,
+    "trend": false
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 24.89,
-    "stop": 23.84,
-    "risk_per_share": 1.05,
-    "target_1": 26.46,
-    "target_2": 26.99,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 952,
-    "capital": 23695.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "change_pct": 11.69,
-      "rel_volume": 0.83,
-      "catalyst": true,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "change_pct": 10.26,
-      "rel_volume": 0.81,
+      "ticker": "DHL.DE",
+      "name": "DHL Group",
+      "change_pct": 1.82,
+      "rel_volume": 0.7,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "AMD",
-      "name": "AMD",
-      "change_pct": 10.21,
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "change_pct": 1.3,
+      "rel_volume": 0.71,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "DTE.DE",
+      "name": "Deutsche Telekom",
+      "change_pct": 1.39,
+      "rel_volume": 0.64,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "IFX.DE",
+      "name": "Infineon",
+      "change_pct": 1.55,
       "rel_volume": 0.47,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "SMCI",
-      "name": "Super Micro",
-      "change_pct": 7.66,
-      "rel_volume": 0.49,
-      "catalyst": true,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "MARA",
-      "name": "MARA Holdings",
-      "change_pct": 7.24,
-      "rel_volume": 0.5,
-      "catalyst": true,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "change_pct": 6.54,
-      "rel_volume": 0.53,
+      "ticker": "SAP.DE",
+      "name": "SAP",
+      "change_pct": 1.27,
+      "rel_volume": 0.56,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
+    },
+    {
+      "ticker": "ADS.DE",
+      "name": "Adidas",
+      "change_pct": 1.71,
+      "rel_volume": 0.38,
+      "catalyst": true,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
