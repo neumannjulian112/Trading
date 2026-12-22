@@ -3,29 +3,21 @@
   "region_label": "Europa",
   "flag": "EU",
   "currency": "EUR",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-22T14:23:14.882713+00:00",
-  "generated_at_local": "22.12.2026, 15:23 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-22T15:16:48.570262+00:00",
+  "generated_at_local": "22.12.2026, 16:16 Uhr",
   "session_date": "2026-12-22",
-  "ticker": "MBG.DE",
-  "name": "Mercedes-Benz",
-  "last_price": 38.83,
-  "previous_close": 38.04,
-  "change_pct": 2.06,
-  "volume": 1225268,
-  "avg_volume": 2746028,
-  "rel_volume": 0.45,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
-  "news": {
-    "sentiment": "neutral",
-    "direction": "unklar",
-    "materiality": "gering",
-    "catalyst": false,
-    "summary": "Türkei-Lobbyarbeit für europäische Produktion ist langfristig relevant, aber ohne konkrete Auswirkung.",
-    "headline": "Turkey lobbies hard to join 'Made in Europe'",
-    "url": "https://finance.yahoo.com/economy/policy/articles/turkey-lobbies-hard-join-made-154116829.html"
-  },
+  "ticker": "P911.DE",
+  "name": "Porsche AG",
+  "last_price": 47.2,
+  "previous_close": 46.12,
+  "change_pct": 2.34,
+  "volume": 124781,
+  "avg_volume": 512872,
+  "rel_volume": 0.24,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (47.03); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "news": null,
   "or_window_min": 15,
   "orb": {
     "market": "Xetra",
@@ -33,15 +25,35 @@
     "window_min": 15,
     "range_window": "09:00–09:15 Uhr",
     "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 47.03,
+    "range_low": 46.33,
+    "current_price": 47.45,
+    "vwap": 47.15,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": true,
     "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 3,
+  "trade_plan": {
+    "entry": 47.45,
+    "stop": 46.33,
+    "risk_per_share": 1.12,
+    "target_1": 49.13,
+    "target_2": 49.69,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 892,
+    "capital": 42325.0,
+    "currency": "EUR"
+  },
   "watchlist_top": [
     {
       "ticker": "MBG.DE",
@@ -49,7 +61,7 @@
       "change_pct": 2.06,
       "rel_volume": 0.45,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "VOW3.DE",
@@ -57,7 +69,7 @@
       "change_pct": 1.87,
       "rel_volume": 0.4,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "ASML.AS",
@@ -65,7 +77,7 @@
       "change_pct": -3.26,
       "rel_volume": 0.22,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "BMW.DE",
@@ -73,7 +85,7 @@
       "change_pct": 1.67,
       "rel_volume": 0.4,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "IFX.DE",
@@ -81,7 +93,7 @@
       "change_pct": -2.15,
       "rel_volume": 0.31,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "P911.DE",
@@ -89,7 +101,7 @@
       "change_pct": 2.34,
       "rel_volume": 0.24,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
