@@ -1,107 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-22T15:16:48.570262+00:00",
-  "generated_at_local": "22.12.2026, 16:16 Uhr",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-22T19:54:31.365981+00:00",
+  "generated_at_local": "22.12.2026, 20:54 Uhr",
   "session_date": "2026-12-22",
-  "ticker": "P911.DE",
-  "name": "Porsche AG",
-  "last_price": 47.2,
-  "previous_close": 46.12,
-  "change_pct": 2.34,
-  "volume": 124781,
-  "avg_volume": 512872,
-  "rel_volume": 0.24,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (47.03); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
-  "news": null,
+  "ticker": "AMD",
+  "name": "AMD",
+  "last_price": 471.49,
+  "previous_close": 504.94,
+  "change_pct": -6.63,
+  "volume": 16610990,
+  "avg_volume": 35449157,
+  "rel_volume": 0.47,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "news": {
+    "sentiment": "negativ",
+    "direction": "ab",
+    "materiality": "mittel",
+    "catalyst": false,
+    "summary": "Konkurrenz-Negativ durch Nvidia-Kreditrating-Downgrade und regulatorische Exportbeschraenkungen belasten den Sektor.",
+    "headline": "Nvidia stock extends losses as S&P cuts chip giant's credit rating",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+  },
   "or_window_min": 15,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
     "window_min": 15,
-    "range_window": "09:00–09:15 Uhr",
-    "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 47.03,
-    "range_low": 46.33,
-    "current_price": 47.45,
-    "vwap": 47.15,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
+    "vwap": null,
+    "volume": null,
     "trend": true
   },
-  "quality": 3,
-  "trade_plan": {
-    "entry": 47.45,
-    "stop": 46.33,
-    "risk_per_share": 1.12,
-    "target_1": 49.13,
-    "target_2": 49.69,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 892,
-    "capital": 42325.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "MBG.DE",
-      "name": "Mercedes-Benz",
-      "change_pct": 2.06,
-      "rel_volume": 0.45,
+      "ticker": "AMD",
+      "name": "AMD",
+      "change_pct": -6.63,
+      "rel_volume": 0.47,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     },
     {
-      "ticker": "VOW3.DE",
-      "name": "Volkswagen",
-      "change_pct": 1.87,
-      "rel_volume": 0.4,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "ASML.AS",
-      "name": "ASML",
-      "change_pct": -3.26,
-      "rel_volume": 0.22,
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "change_pct": -4.39,
+      "rel_volume": 0.51,
       "catalyst": true,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "BMW.DE",
-      "name": "BMW",
-      "change_pct": 1.67,
-      "rel_volume": 0.4,
+      "ticker": "INTC",
+      "name": "Intel",
+      "change_pct": -4.22,
+      "rel_volume": 0.43,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     },
     {
-      "ticker": "IFX.DE",
-      "name": "Infineon",
-      "change_pct": -2.15,
-      "rel_volume": 0.31,
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "change_pct": -2.74,
+      "rel_volume": 0.57,
       "catalyst": true,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "P911.DE",
-      "name": "Porsche AG",
-      "change_pct": 2.34,
-      "rel_volume": 0.24,
-      "catalyst": false,
-      "status": "ausbruch_auf"
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": -2.7,
+      "rel_volume": 0.37,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro",
+      "change_pct": -2.21,
+      "rel_volume": 0.35,
+      "catalyst": true,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
