@@ -1,115 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-23T15:10:13.872909+00:00",
-  "generated_at_local": "23.12.2026, 16:10 Uhr",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-23T19:34:48.936117+00:00",
+  "generated_at_local": "23.12.2026, 20:34 Uhr",
   "session_date": "2026-12-23",
-  "ticker": "ALV.DE",
-  "name": "Allianz",
-  "last_price": 482.4,
-  "previous_close": 475.1,
-  "change_pct": 1.54,
-  "volume": 210823,
-  "avg_volume": 541484,
-  "rel_volume": 0.39,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (480.5); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "ticker": "MSTR",
+  "name": "MicroStrategy",
+  "last_price": 61.17,
+  "previous_close": 57.98,
+  "change_pct": 5.5,
+  "volume": 20809077,
+  "avg_volume": 28000795,
+  "rel_volume": 0.74,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
     "sentiment": "positiv",
     "direction": "auf",
     "materiality": "mittel",
-    "catalyst": true,
-    "summary": "Allianz startet Lloyd's-Rückversicherungssyndika, was Geschäftserweiterung und Einnahmepotenzial signalisiert.",
-    "headline": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
-    "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html"
+    "catalyst": false,
+    "summary": "Positive Stimmung durch Crypto-Tailwind und Anthropic-AI-Nachricht, aber keine unmittelbaren Kurskatalysten.",
+    "headline": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-eliminated-ebay-ebay-position-172843886.html"
   },
   "or_window_min": 15,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
     "window_min": 15,
-    "range_window": "09:00–09:15 Uhr",
-    "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 480.5,
-    "range_low": 478.4,
-    "current_price": 483.9,
-    "vwap": 482.46,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
-    "trend": true
+    "vwap": null,
+    "volume": null,
+    "trend": false
   },
-  "quality": 3,
-  "trade_plan": {
-    "entry": 483.9,
-    "stop": 478.4,
-    "risk_per_share": 5.5,
-    "target_1": 492.15,
-    "target_2": 494.9,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 181,
-    "capital": 87586.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "change_pct": 1.54,
-      "rel_volume": 0.39,
-      "catalyst": true,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "ENR.DE",
-      "name": "Siemens Energy",
-      "change_pct": 2.29,
-      "rel_volume": 0.22,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "change_pct": 5.5,
+      "rel_volume": 0.74,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "RHM.DE",
-      "name": "Rheinmetall",
-      "change_pct": 1.91,
+      "ticker": "NIO",
+      "name": "NIO",
+      "change_pct": -4.36,
+      "rel_volume": 0.64,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "GME",
+      "name": "GameStop",
+      "change_pct": 4.5,
+      "rel_volume": 0.52,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "change_pct": -5.18,
       "rel_volume": 0.26,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "DBK.DE",
-      "name": "Deutsche Bank",
-      "change_pct": 2.01,
-      "rel_volume": 0.24,
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "change_pct": 2.74,
+      "rel_volume": 0.42,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "MBG.DE",
-      "name": "Mercedes-Benz",
-      "change_pct": 1.33,
-      "rel_volume": 0.35,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "change_pct": 1.31,
+      "ticker": "INTC",
+      "name": "Intel",
+      "change_pct": -3.75,
       "rel_volume": 0.3,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
