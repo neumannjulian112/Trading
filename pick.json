@@ -1,115 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-24T15:05:20.179541+00:00",
-  "generated_at_local": "24.12.2026, 16:05 Uhr",
-  "session_date": "2026-12-23",
-  "ticker": "ALV.DE",
-  "name": "Allianz",
-  "last_price": 482.6,
-  "previous_close": 475.1,
-  "change_pct": 1.58,
-  "volume": 526256,
-  "avg_volume": 541484,
-  "rel_volume": 0.97,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (480.5); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-24T19:30:26.943641+00:00",
+  "generated_at_local": "24.12.2026, 20:30 Uhr",
+  "session_date": "2026-12-24",
+  "ticker": "MSTR",
+  "name": "MicroStrategy",
+  "last_price": 65.9,
+  "previous_close": 61.41,
+  "change_pct": 7.31,
+  "volume": 33907515,
+  "avg_volume": 28574338,
+  "rel_volume": 1.19,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "negativ",
-    "direction": "ab",
+    "sentiment": "positiv",
+    "direction": "auf",
     "materiality": "mittel",
     "catalyst": false,
-    "summary": "Allgemeine Marktwarnung durch prominenten Ökonom vor Rücksetzer 2027; keine unternehmenstypischen Nachrichten für Allianz.",
-    "headline": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
-    "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html"
+    "summary": "Bitcoin-Rally hebt MicroStrategy-Aktie, aber keine neuen fundamentalen Nachrichten oder Zahlen.",
+    "headline": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks",
+    "url": "https://www.tikr.com/blog/strategy-soars-8-as-bitcoin-rebound-lifts-crypto-stocks?ref=yahoofinance&tlnk=yf-261224-2h77mmrh"
   },
   "or_window_min": 15,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
     "window_min": 15,
-    "range_window": "09:00–09:15 Uhr",
-    "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 480.5,
-    "range_low": 478.4,
-    "current_price": 483.4,
-    "vwap": 482.67,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
-    "trend": true
+    "vwap": null,
+    "volume": null,
+    "trend": false
   },
-  "quality": 3,
-  "trade_plan": {
-    "entry": 483.4,
-    "stop": 478.4,
-    "risk_per_share": 5.0,
-    "target_1": 490.9,
-    "target_2": 493.4,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 200,
-    "capital": 96680.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "RHM.DE",
-      "name": "Rheinmetall",
-      "change_pct": 3.56,
-      "rel_volume": 0.77,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "change_pct": 7.31,
+      "rel_volume": 1.19,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "MBG.DE",
-      "name": "Mercedes-Benz",
-      "change_pct": 1.96,
-      "rel_volume": 0.89,
+      "ticker": "GME",
+      "name": "GameStop",
+      "change_pct": 3.83,
+      "rel_volume": 0.71,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "ENR.DE",
-      "name": "Siemens Energy",
-      "change_pct": 3.12,
-      "rel_volume": 0.55,
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": 3.55,
+      "rel_volume": 0.6,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "BMW.DE",
-      "name": "BMW",
-      "change_pct": 2.28,
-      "rel_volume": 0.67,
+      "ticker": "MARA",
+      "name": "MARA Holdings",
+      "change_pct": 2.73,
+      "rel_volume": 0.46,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "ALV.DE",
-      "name": "Allianz",
-      "change_pct": 1.58,
-      "rel_volume": 0.97,
+      "ticker": "NIO",
+      "name": "NIO",
+      "change_pct": 1.14,
+      "rel_volume": 0.51,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "change_pct": 1.48,
-      "rel_volume": 0.84,
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "change_pct": 1.3,
+      "rel_volume": 0.44,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
