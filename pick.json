@@ -1,115 +1,95 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-23T19:52:12.326093+00:00",
-  "generated_at_local": "23.12.2026, 20:52 Uhr",
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-24T14:06:54.302676+00:00",
+  "generated_at_local": "24.12.2026, 15:06 Uhr",
   "session_date": "2026-12-23",
-  "ticker": "SOFI",
-  "name": "SoFi",
-  "last_price": 13.21,
-  "previous_close": 13.06,
-  "change_pct": 1.15,
-  "volume": 30198480,
-  "avg_volume": 56596507,
-  "rel_volume": 0.53,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (13.03); 2/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "ticker": "RHM.DE",
+  "name": "Rheinmetall",
+  "last_price": 824.3,
+  "previous_close": 796.0,
+  "change_pct": 3.56,
+  "volume": 193974,
+  "avg_volume": 252705,
+  "rel_volume": 0.77,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
     "sentiment": "positiv",
     "direction": "auf",
     "materiality": "mittel",
     "catalyst": false,
-    "summary": "Positive Analyst-Bewertungen und Kapitalrückgaben stützen Aktie, aber bewertungstechnisch bereits eingepreist.",
-    "headline": "SoFi (SOFI) Stock May Look Fully Priced On Capital Returns",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-sofi-stock-may-look-141046972.html"
+    "summary": "Defensives Sentiment durch Regierungsgespräche zu Rüstungsinvestitionen positiv, aber keine konkreten Verträge gemeldet.",
+    "headline": "Germany's North Rhine-Westphalia discussed defence investments with Lockheed, Rafael",
+    "url": "https://uk.finance.yahoo.com/news/germanys-north-rhine-westphalia-discussed-230420155.html"
   },
   "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 15,
-    "range_window": "15:30–15:45 Uhr",
-    "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 13.03,
-    "range_low": 12.83,
-    "current_price": 13.24,
-    "vwap": 13.04,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": false,
+    "vwap": null,
+    "volume": null,
     "trend": true
   },
-  "quality": 2,
-  "trade_plan": {
-    "entry": 13.24,
-    "stop": 12.83,
-    "risk_per_share": 0.41,
-    "target_1": 13.86,
-    "target_2": 14.06,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 2439,
-    "capital": 32292.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "change_pct": 5.5,
-      "rel_volume": 0.74,
+      "ticker": "RHM.DE",
+      "name": "Rheinmetall",
+      "change_pct": 3.56,
+      "rel_volume": 0.77,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
     },
     {
-      "ticker": "NIO",
-      "name": "NIO",
-      "change_pct": -4.36,
-      "rel_volume": 0.64,
+      "ticker": "MBG.DE",
+      "name": "Mercedes-Benz",
+      "change_pct": 1.96,
+      "rel_volume": 0.89,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "GME",
-      "name": "GameStop",
-      "change_pct": 4.5,
-      "rel_volume": 0.52,
+      "ticker": "ENR.DE",
+      "name": "Siemens Energy",
+      "change_pct": 3.12,
+      "rel_volume": 0.55,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "AMD",
-      "name": "AMD",
-      "change_pct": -5.18,
-      "rel_volume": 0.26,
+      "ticker": "BMW.DE",
+      "name": "BMW",
+      "change_pct": 2.28,
+      "rel_volume": 0.67,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "MARA",
-      "name": "MARA Holdings",
-      "change_pct": 2.74,
-      "rel_volume": 0.42,
+      "ticker": "ALV.DE",
+      "name": "Allianz",
+      "change_pct": 1.58,
+      "rel_volume": 0.97,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "INTC",
-      "name": "Intel",
-      "change_pct": -3.75,
-      "rel_volume": 0.3,
+      "ticker": "SIE.DE",
+      "name": "Siemens",
+      "change_pct": 1.48,
+      "rel_volume": 0.84,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
