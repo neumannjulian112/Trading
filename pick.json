@@ -3,28 +3,28 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-25T19:18:00.829621+00:00",
-  "generated_at_local": "25.12.2026, 20:18 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-25T19:40:49.882601+00:00",
+  "generated_at_local": "25.12.2026, 20:40 Uhr",
   "session_date": "2026-12-24",
-  "ticker": "MSTR",
-  "name": "MicroStrategy",
-  "last_price": 65.9,
-  "previous_close": 61.41,
-  "change_pct": 7.31,
-  "volume": 34265700,
-  "avg_volume": 28578800,
-  "rel_volume": 1.2,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "F",
+  "name": "Ford",
+  "last_price": 12.75,
+  "previous_close": 12.59,
+  "change_pct": 1.27,
+  "volume": 19567500,
+  "avg_volume": 51284245,
+  "rel_volume": 0.38,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (12.62); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
     "sentiment": "positiv",
     "direction": "auf",
     "materiality": "mittel",
     "catalyst": false,
-    "summary": "Bitcoin-Rebound treibt MicroStrategy's Bestände und Aktienkurs, starke Korrelation bekräftigt Handelslogik.",
-    "headline": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
-    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/"
+    "summary": "Import-Bann-Tailwind und Congressional-Support stützen Ford-Bewertungsfall trotz Tesla-Vergleich-Nachteile.",
+    "headline": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+    "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
   },
   "or_window_min": 15,
   "orb": {
@@ -33,15 +33,35 @@
     "window_min": 15,
     "range_window": "15:30–15:45 Uhr",
     "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 12.62,
+    "range_low": 12.56,
+    "current_price": 12.78,
+    "vwap": 12.74,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
-    "trend": false
+    "vwap": true,
+    "volume": true,
+    "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 3,
+  "trade_plan": {
+    "entry": 12.78,
+    "stop": 12.56,
+    "risk_per_share": 0.22,
+    "target_1": 13.11,
+    "target_2": 13.22,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 4545,
+    "capital": 58085.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
       "ticker": "MSTR",
@@ -49,7 +69,7 @@
       "change_pct": 7.31,
       "rel_volume": 1.2,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "GME",
@@ -57,7 +77,7 @@
       "change_pct": 3.83,
       "rel_volume": 0.72,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "COIN",
@@ -65,7 +85,7 @@
       "change_pct": 3.55,
       "rel_volume": 0.6,
       "catalyst": true,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "MARA",
@@ -73,7 +93,7 @@
       "change_pct": 2.73,
       "rel_volume": 0.46,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "NFLX",
@@ -81,7 +101,7 @@
       "change_pct": 1.3,
       "rel_volume": 0.45,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "NIO",
@@ -89,7 +109,7 @@
       "change_pct": 1.14,
       "rel_volume": 0.51,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
