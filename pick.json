@@ -1,115 +1,87 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-25T19:40:49.882601+00:00",
-  "generated_at_local": "25.12.2026, 20:40 Uhr",
-  "session_date": "2026-12-24",
-  "ticker": "F",
-  "name": "Ford",
-  "last_price": 12.75,
-  "previous_close": 12.59,
-  "change_pct": 1.27,
-  "volume": 19567500,
-  "avg_volume": 51284245,
-  "rel_volume": 0.38,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (12.62); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
-  "news": {
-    "sentiment": "positiv",
-    "direction": "auf",
-    "materiality": "mittel",
-    "catalyst": false,
-    "summary": "Import-Bann-Tailwind und Congressional-Support stützen Ford-Bewertungsfall trotz Tesla-Vergleich-Nachteile.",
-    "headline": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
-    "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
-  },
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-28T16:58:49.501524+00:00",
+  "generated_at_local": "28.12.2026, 17:58 Uhr",
+  "session_date": "2026-12-28",
+  "ticker": "RHM.DE",
+  "name": "Rheinmetall",
+  "last_price": 850.6,
+  "previous_close": 824.3,
+  "change_pct": 3.19,
+  "volume": 200888,
+  "avg_volume": 261723,
+  "rel_volume": 0.77,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "news": null,
   "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 15,
-    "range_window": "15:30–15:45 Uhr",
-    "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 12.62,
-    "range_low": 12.56,
-    "current_price": 12.78,
-    "vwap": 12.74,
-    "breakout_status": "ausbruch_auf"
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
+    "vwap": null,
+    "volume": null,
     "trend": true
   },
-  "quality": 3,
-  "trade_plan": {
-    "entry": 12.78,
-    "stop": 12.56,
-    "risk_per_share": 0.22,
-    "target_1": 13.11,
-    "target_2": 13.22,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 4545,
-    "capital": 58085.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
-      "change_pct": 7.31,
-      "rel_volume": 1.2,
+      "ticker": "RHM.DE",
+      "name": "Rheinmetall",
+      "change_pct": 3.19,
+      "rel_volume": 0.77,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "GME",
-      "name": "GameStop",
-      "change_pct": 3.83,
-      "rel_volume": 0.72,
-      "catalyst": true,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "change_pct": 3.55,
-      "rel_volume": 0.6,
-      "catalyst": true,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "MARA",
-      "name": "MARA Holdings",
-      "change_pct": 2.73,
-      "rel_volume": 0.46,
+      "ticker": "ASML.AS",
+      "name": "ASML",
+      "change_pct": 2.06,
+      "rel_volume": 0.52,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "change_pct": 1.3,
-      "rel_volume": 0.45,
+      "ticker": "P911.DE",
+      "name": "Porsche AG",
+      "change_pct": -1.35,
+      "rel_volume": 0.48,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
     },
     {
-      "ticker": "NIO",
-      "name": "NIO",
-      "change_pct": 1.14,
-      "rel_volume": 0.51,
+      "ticker": "ADS.DE",
+      "name": "Adidas",
+      "change_pct": 1.44,
+      "rel_volume": 0.42,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
+    },
+    {
+      "ticker": "BMW.DE",
+      "name": "BMW",
+      "change_pct": -1.21,
+      "rel_volume": 0.47,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "VOW3.DE",
+      "name": "Volkswagen",
+      "change_pct": -1.12,
+      "rel_volume": 0.49,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
