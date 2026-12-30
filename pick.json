@@ -3,28 +3,28 @@
   "region_label": "Europa",
   "flag": "EU",
   "currency": "EUR",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-30T14:32:47.646624+00:00",
-  "generated_at_local": "30.12.2026, 15:32 Uhr",
+  "phase": "breakout",
+  "status": "ausbruch_bestaetigt",
+  "generated_at": "2026-12-30T15:32:13.622286+00:00",
+  "generated_at_local": "30.12.2026, 16:32 Uhr",
   "session_date": "2026-12-30",
-  "ticker": "SAP.DE",
-  "name": "SAP",
-  "last_price": 195.5,
-  "previous_close": 193.16,
-  "change_pct": 1.21,
-  "volume": 1533133,
-  "avg_volume": 2220560,
-  "rel_volume": 0.69,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "IFX.DE",
+  "name": "Infineon",
+  "last_price": 49.44,
+  "previous_close": 49.17,
+  "change_pct": 0.54,
+  "volume": 2007222,
+  "avg_volume": 4919204,
+  "rel_volume": 0.41,
+  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (49.1); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
   "news": {
-    "sentiment": "neutral",
-    "direction": "unklar",
-    "materiality": "gering",
-    "catalyst": false,
-    "summary": "Schlagzeile bezieht sich auf Kyndryl (KD), nicht auf SAP; keine direkten Auswirkungen auf SAP erkennbar.",
-    "headline": "How Investors Are Reacting To Kyndryl Holdings (KD) AI Security Launch",
-    "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-kyndryl-holdings-kd-030904241.html"
+    "sentiment": "positiv",
+    "direction": "auf",
+    "materiality": "mittel",
+    "catalyst": true,
+    "summary": "Früherreichung des 1-Milliarden-Euro-Ziels bei Quantum-Security deutet auf starke Geschäftsentwicklung und Strategieerfolg hin.",
+    "headline": "Infineon could hit 1 billion euro quantum security goal a year early: analyst",
+    "url": "https://finance.yahoo.com/technology/articles/infineon-could-hit-1-billion-155356373.html"
   },
   "or_window_min": 15,
   "orb": {
@@ -33,15 +33,35 @@
     "window_min": 15,
     "range_window": "09:00–09:15 Uhr",
     "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 49.1,
+    "range_low": 48.78,
+    "current_price": 49.44,
+    "vwap": 49.32,
+    "breakout_status": "ausbruch_auf"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": true,
     "trend": true
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 3,
+  "trade_plan": {
+    "entry": 49.44,
+    "stop": 48.78,
+    "risk_per_share": 0.66,
+    "target_1": 50.43,
+    "target_2": 50.76,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 1515,
+    "capital": 74902.0,
+    "currency": "EUR"
+  },
   "watchlist_top": [
     {
       "ticker": "SAP.DE",
@@ -49,7 +69,7 @@
       "change_pct": 1.21,
       "rel_volume": 0.69,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "SIE.DE",
@@ -57,7 +77,7 @@
       "change_pct": 0.79,
       "rel_volume": 0.56,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "P911.DE",
@@ -65,7 +85,7 @@
       "change_pct": 0.99,
       "rel_volume": 0.43,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     },
     {
       "ticker": "DHL.DE",
@@ -73,7 +93,7 @@
       "change_pct": 0.64,
       "rel_volume": 0.59,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "BAYN.DE",
@@ -81,7 +101,7 @@
       "change_pct": 0.65,
       "rel_volume": 0.49,
       "catalyst": false,
-      "status": null
+      "status": "in_spanne"
     },
     {
       "ticker": "ADS.DE",
@@ -89,7 +109,7 @@
       "change_pct": 0.82,
       "rel_volume": 0.35,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_auf"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
