@@ -1,115 +1,95 @@
 {
-  "region": "europe",
-  "region_label": "Europa",
-  "flag": "EU",
-  "currency": "EUR",
-  "phase": "breakout",
-  "status": "ausbruch_bestaetigt",
-  "generated_at": "2026-12-30T15:32:13.622286+00:00",
-  "generated_at_local": "30.12.2026, 16:32 Uhr",
+  "region": "usa",
+  "region_label": "USA",
+  "flag": "US",
+  "currency": "USD",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-30T20:13:35.471788+00:00",
+  "generated_at_local": "30.12.2026, 21:13 Uhr",
   "session_date": "2026-12-30",
-  "ticker": "IFX.DE",
-  "name": "Infineon",
-  "last_price": 49.44,
-  "previous_close": 49.17,
-  "change_pct": 0.54,
-  "volume": 2007222,
-  "avg_volume": 4919204,
-  "rel_volume": 0.41,
-  "rationale": "Long-Ausbruch ueber dem Spannen-Hoch (49.1); 3/3 Qualitaetsfilter erfuellt (VWAP / Volumen / Trend).",
+  "ticker": "COIN",
+  "name": "Coinbase",
+  "last_price": 92.93,
+  "previous_close": 96.4,
+  "change_pct": -3.6,
+  "volume": 4791970,
+  "avg_volume": 9818568,
+  "rel_volume": 0.49,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "positiv",
-    "direction": "auf",
-    "materiality": "mittel",
+    "sentiment": "negativ",
+    "direction": "ab",
+    "materiality": "hoch",
     "catalyst": true,
-    "summary": "Früherreichung des 1-Milliarden-Euro-Ziels bei Quantum-Security deutet auf starke Geschäftsentwicklung und Strategieerfolg hin.",
-    "headline": "Infineon could hit 1 billion euro quantum security goal a year early: analyst",
-    "url": "https://finance.yahoo.com/technology/articles/infineon-could-hit-1-billion-155356373.html"
+    "summary": "Bestätigte $87.5M Hack-Verluste und Sicherheitsprobleme belasten Vertrauen und Geschäftsbetrieb erheblich.",
+    "headline": "Coinbase, Kraken single-stock perpetual futures temporarily blocked",
+    "url": "https://finance.yahoo.com/video/coinbase-kraken-single-stock-perpetual-futures-temporarily-blocked-145007962.html"
   },
-  "or_window_min": 15,
+  "or_window_min": 5,
   "orb": {
-    "market": "Xetra",
-    "open_local": "09:00 Uhr",
-    "window_min": 15,
-    "range_window": "09:00–09:15 Uhr",
-    "entry_decision": "ab 09:15 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 49.1,
-    "range_low": 48.78,
-    "current_price": 49.44,
-    "vwap": 49.32,
-    "breakout_status": "ausbruch_auf"
+    "market": "NYSE / Nasdaq",
+    "open_local": "15:30 Uhr",
+    "window_min": 5,
+    "range_window": "15:30–15:35 Uhr",
+    "entry_decision": "ab 15:35 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": true,
-    "volume": true,
-    "trend": true
+    "vwap": null,
+    "volume": null,
+    "trend": false
   },
-  "quality": 3,
-  "trade_plan": {
-    "entry": 49.44,
-    "stop": 48.78,
-    "risk_per_share": 0.66,
-    "target_1": 50.43,
-    "target_2": 50.76,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 1515,
-    "capital": 74902.0,
-    "currency": "EUR"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "SAP.DE",
-      "name": "SAP",
-      "change_pct": 1.21,
-      "rel_volume": 0.69,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "SIE.DE",
-      "name": "Siemens",
-      "change_pct": 0.79,
-      "rel_volume": 0.56,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "P911.DE",
-      "name": "Porsche AG",
-      "change_pct": 0.99,
-      "rel_volume": 0.43,
-      "catalyst": false,
-      "status": "ausbruch_auf"
-    },
-    {
-      "ticker": "DHL.DE",
-      "name": "DHL Group",
-      "change_pct": 0.64,
-      "rel_volume": 0.59,
-      "catalyst": false,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "BAYN.DE",
-      "name": "Bayer",
-      "change_pct": 0.65,
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "change_pct": -3.6,
       "rel_volume": 0.49,
-      "catalyst": false,
-      "status": "in_spanne"
+      "catalyst": true,
+      "status": null
     },
     {
-      "ticker": "ADS.DE",
-      "name": "Adidas",
-      "change_pct": 0.82,
-      "rel_volume": 0.35,
+      "ticker": "NIO",
+      "name": "NIO",
+      "change_pct": -2.38,
+      "rel_volume": 0.7,
       "catalyst": false,
-      "status": "ausbruch_auf"
+      "status": null
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "change_pct": -2.95,
+      "rel_volume": 0.44,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "change_pct": -3.02,
+      "rel_volume": 0.38,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SoFi",
+      "change_pct": -1.6,
+      "rel_volume": 0.61,
+      "catalyst": true,
+      "status": null
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "change_pct": -1.67,
+      "rel_volume": 0.37,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
