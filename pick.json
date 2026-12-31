@@ -3,61 +3,81 @@
   "region_label": "USA",
   "flag": "US",
   "currency": "USD",
-  "phase": "screen",
-  "status": "vorboerslich",
-  "generated_at": "2026-12-31T20:30:55.987994+00:00",
-  "generated_at_local": "31.12.2026, 21:30 Uhr",
+  "phase": "breakout",
+  "status": "kein_setup",
+  "generated_at": "2026-12-31T20:50:33.598022+00:00",
+  "generated_at_local": "31.12.2026, 21:50 Uhr",
   "session_date": "2026-12-31",
-  "ticker": "COIN",
-  "name": "Coinbase",
-  "last_price": 94.54,
-  "previous_close": 93.3,
-  "change_pct": 1.32,
-  "volume": 5816707,
-  "avg_volume": 9476175,
-  "rel_volume": 0.61,
-  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
+  "ticker": "SOFI",
+  "name": "SoFi",
+  "last_price": 12.6,
+  "previous_close": 12.7,
+  "change_pct": -0.79,
+  "volume": 37132514,
+  "avg_volume": 51502931,
+  "rel_volume": 0.72,
+  "rationale": "Noch kein Long-Ausbruch in der Beobachtungsliste. Naechster Kandidat am Spannen-Hoch: SoFi (Spanne 12.56–12.75, aktuell 12.6).",
   "news": {
     "sentiment": "negativ",
     "direction": "ab",
-    "materiality": "hoch",
-    "catalyst": true,
-    "summary": "Richterliche Blockade von Stock Perpetuals durch CFTC-Eingriff stellt regulatorisches Risiko dar und belastet Coinbase direkt.",
-    "headline": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
-    "url": "https://www.tikr.com/blog/a-judge-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-thats-a-setback-for-coinbase?ref=yahoofinance&tlnk=yf-261231-682qcxrf"
+    "materiality": "mittel",
+    "catalyst": false,
+    "summary": "Aktie bereits über 50% gefallen; Analyst-Bewertung deutet auf anhaltende Schwäche hin.",
+    "headline": "BFH or SOFI: Which Is the Better Value Stock Right Now?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bfh-sofi-better-value-stock-154004146.html"
   },
-  "or_window_min": 5,
+  "or_window_min": 15,
   "orb": {
     "market": "NYSE / Nasdaq",
     "open_local": "15:30 Uhr",
-    "window_min": 5,
-    "range_window": "15:30–15:35 Uhr",
-    "entry_decision": "ab 15:35 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
+    "window_min": 15,
+    "range_window": "15:30–15:45 Uhr",
+    "entry_decision": "ab 15:45 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
+    "range_high": 12.75,
+    "range_low": 12.56,
+    "current_price": 12.6,
+    "vwap": 12.51,
+    "breakout_status": "in_spanne"
   },
   "checks": {
-    "vwap": null,
-    "volume": null,
+    "vwap": true,
+    "volume": false,
     "trend": false
   },
-  "quality": null,
-  "trade_plan": null,
+  "quality": 1,
+  "trade_plan": {
+    "entry": 12.75,
+    "stop": 12.56,
+    "risk_per_share": 0.19,
+    "target_1": 13.04,
+    "target_2": 13.13,
+    "target_r": [
+      1.5,
+      2.0
+    ],
+    "account": 100000.0,
+    "risk_pct": 1.0,
+    "position_size": 5263,
+    "capital": 67103.0,
+    "currency": "USD"
+  },
   "watchlist_top": [
     {
-      "ticker": "COIN",
-      "name": "Coinbase",
-      "change_pct": 1.32,
-      "rel_volume": 0.61,
-      "catalyst": true,
-      "status": null
+      "ticker": "SOFI",
+      "name": "SoFi",
+      "change_pct": -0.79,
+      "rel_volume": 0.72,
+      "catalyst": false,
+      "status": "in_spanne"
     },
     {
-      "ticker": "INTC",
-      "name": "Intel",
-      "change_pct": -2.17,
-      "rel_volume": 0.3,
-      "catalyst": false,
-      "status": null
+      "ticker": "SMCI",
+      "name": "Super Micro",
+      "change_pct": -1.09,
+      "rel_volume": 0.29,
+      "catalyst": true,
+      "status": "ausbruch_ab"
     },
     {
       "ticker": "BA",
@@ -65,31 +85,31 @@
       "change_pct": -1.03,
       "rel_volume": 0.57,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
-      "ticker": "SOFI",
-      "name": "SoFi",
-      "change_pct": -0.79,
-      "rel_volume": 0.72,
+      "ticker": "INTC",
+      "name": "Intel",
+      "change_pct": -2.17,
+      "rel_volume": 0.3,
       "catalyst": false,
-      "status": null
+      "status": "ausbruch_ab"
     },
     {
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "change_pct": -1.08,
-      "rel_volume": 0.48,
-      "catalyst": true,
-      "status": null
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "change_pct": -1.35,
+      "rel_volume": 0.33,
+      "catalyst": false,
+      "status": "ausbruch_ab"
     },
     {
-      "ticker": "AMD",
-      "name": "AMD",
-      "change_pct": -1.73,
-      "rel_volume": 0.29,
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "change_pct": 0.94,
+      "rel_volume": 0.53,
       "catalyst": true,
-      "status": null
+      "status": "in_spanne"
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
