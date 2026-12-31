@@ -1,115 +1,95 @@
 {
-  "region": "usa",
-  "region_label": "USA",
-  "flag": "US",
-  "currency": "USD",
-  "phase": "breakout",
-  "status": "kein_setup",
-  "generated_at": "2026-12-30T20:37:55.538001+00:00",
-  "generated_at_local": "30.12.2026, 21:37 Uhr",
+  "region": "europe",
+  "region_label": "Europa",
+  "flag": "EU",
+  "currency": "EUR",
+  "phase": "screen",
+  "status": "vorboerslich",
+  "generated_at": "2026-12-31T14:44:43.393830+00:00",
+  "generated_at_local": "31.12.2026, 15:44 Uhr",
   "session_date": "2026-12-30",
-  "ticker": "NIO",
-  "name": "NIO",
-  "last_price": 2.47,
-  "previous_close": 2.53,
-  "change_pct": -2.38,
-  "volume": 36693864,
-  "avg_volume": 52523282,
-  "rel_volume": 0.7,
-  "rationale": "Noch kein Long-Ausbruch in der Beobachtungsliste. Naechster Kandidat am Spannen-Hoch: NIO (Spanne 2.5–2.57, aktuell 2.48).",
+  "ticker": "SAP.DE",
+  "name": "SAP",
+  "last_price": 195.5,
+  "previous_close": 193.16,
+  "change_pct": 1.21,
+  "volume": 1533133,
+  "avg_volume": 2220560,
+  "rel_volume": 0.69,
+  "rationale": "Vorboerslicher Favorit aus der Top-10-Beobachtungsliste. Der bestaetigte Pick mit Signal-Qualitaet und Trade-Plan folgt nach Eroeffnung.",
   "news": {
-    "sentiment": "negativ",
-    "direction": "ab",
-    "materiality": "hoch",
+    "sentiment": "neutral",
+    "direction": "unklar",
+    "materiality": "gering",
     "catalyst": false,
-    "summary": "Stock ist 64% von Hochs gefallen, kein neuer konkreter Catalyst erkennbar, nur Stimmungsbarometer.",
-    "headline": "XPeng Is Down 6% in a Week. What Will It Take to Get XPEV Stock Back to $10?",
-    "url": "https://www.tikr.com/blog/xpeng-is-down-6-in-a-week-what-will-it-take-to-get-xpev-stock-back-to-10?ref=yahoofinance&tlnk=yf-261230-x569pgv3"
+    "summary": "Vergleich mit Kryptowährungsunternehmen ist nicht SAP-relevant und ohne konkrete Geschäftsauswirkungen.",
+    "headline": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
+    "url": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/"
   },
   "or_window_min": 15,
   "orb": {
-    "market": "NYSE / Nasdaq",
-    "open_local": "15:30 Uhr",
+    "market": "Xetra",
+    "open_local": "09:00 Uhr",
     "window_min": 15,
-    "range_window": "15:30–15:45 Uhr",
-    "entry_decision": "ab 15:45 Uhr",
-    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen.",
-    "range_high": 2.57,
-    "range_low": 2.5,
-    "current_price": 2.48,
-    "vwap": 2.48,
-    "breakout_status": "ausbruch_ab"
+    "range_window": "09:00–09:15 Uhr",
+    "entry_decision": "ab 09:15 Uhr",
+    "logic": "Eroeffnungsspanne (Hoch/Tief des Zeitfensters) merken. Long-Signal beim Bruch ueber das Spannen-Hoch, Stop-Loss knapp unter das Spannen-Tief, Ziel rund 1,5–2× des Risikos. Position spaetestens zum Handelsschluss schliessen."
   },
   "checks": {
-    "vwap": false,
-    "volume": false,
-    "trend": false
+    "vwap": null,
+    "volume": null,
+    "trend": true
   },
-  "quality": 0,
-  "trade_plan": {
-    "entry": 2.57,
-    "stop": 2.5,
-    "risk_per_share": 0.07,
-    "target_1": 2.67,
-    "target_2": 2.71,
-    "target_r": [
-      1.5,
-      2.0
-    ],
-    "account": 100000.0,
-    "risk_pct": 1.0,
-    "position_size": 14285,
-    "capital": 36712.0,
-    "currency": "USD"
-  },
+  "quality": null,
+  "trade_plan": null,
   "watchlist_top": [
     {
-      "ticker": "NIO",
-      "name": "NIO",
-      "change_pct": -2.38,
-      "rel_volume": 0.7,
+      "ticker": "SAP.DE",
+      "name": "SAP",
+      "change_pct": 1.21,
+      "rel_volume": 0.69,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "SOFI",
-      "name": "SoFi",
-      "change_pct": -1.6,
-      "rel_volume": 0.61,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "GME",
-      "name": "GameStop",
-      "change_pct": -1.9,
-      "rel_volume": 0.29,
+      "ticker": "SIE.DE",
+      "name": "Siemens",
+      "change_pct": 0.79,
+      "rel_volume": 0.56,
       "catalyst": false,
-      "status": "ausbruch_ab"
+      "status": null
     },
     {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "change_pct": -1.14,
+      "ticker": "P911.DE",
+      "name": "Porsche AG",
+      "change_pct": 0.99,
       "rel_volume": 0.43,
-      "catalyst": true,
-      "status": "in_spanne"
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel",
-      "change_pct": -1.85,
-      "rel_volume": 0.3,
-      "catalyst": true,
-      "status": "ausbruch_ab"
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "change_pct": 0.83,
-      "rel_volume": 0.67,
       "catalyst": false,
-      "status": "in_spanne"
+      "status": null
+    },
+    {
+      "ticker": "DHL.DE",
+      "name": "DHL Group",
+      "change_pct": 0.64,
+      "rel_volume": 0.59,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "BAYN.DE",
+      "name": "Bayer",
+      "change_pct": 0.65,
+      "rel_volume": 0.49,
+      "catalyst": false,
+      "status": null
+    },
+    {
+      "ticker": "MC.PA",
+      "name": "LVMH",
+      "change_pct": -0.89,
+      "rel_volume": 0.34,
+      "catalyst": false,
+      "status": null
     }
   ],
   "disclaimer": "Beispielaktie zum Üben – keine Anlageempfehlung."
